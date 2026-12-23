@@ -1,11 +1,10 @@
-# NAME: Wi-Fi Calling
-# DESC: SIM卡 Wi-Fi Calling (ePDG) 运营商精准分流规则列表
-# UPDATED: 2026-07-29
-# 新西兰 (Spark NZ / Skinny NZ)
-# ==========================================
+# Wi-Fi Calling | 新西兰 Spark / Skinny
+# 运营商网关、认证域及原有三个单地址。与主表共用 WiFiCalling 手选组。
 DOMAIN-SUFFIX,mnc005.mcc530.pub.3gppnetwork.org
-DOMAIN-SUFFIX,skinny.co.nz
 DOMAIN,epdg.epc.mnc005.mcc530.pub.3gppnetwork.spark.co.nz
+DOMAIN-SUFFIX,skinny.co.nz
+
+# 仅对已经取得的 IP 匹配
 IP-CIDR,122.63.255.109/32,no-resolve
 IP-CIDR,122.63.255.112/32,no-resolve
 IP-CIDR,122.63.255.115/32,no-resolve

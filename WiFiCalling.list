@@ -1,6 +1,6 @@
-# NAME: Wi-Fi Calling
-# DESC: SIM卡 Wi-Fi Calling (ePDG) 运营商精准分流规则列表
-# UPDATED: 2026-07-29
+# Wi-Fi Calling | DE / NL / UK / US
+# 保留运营商认证域名与 IP 兜底。网段不按端口裁剪。
+# 新西兰由 Wi-FiCallingNZ.list 单独维护。
 
 # ==========================================
 # 德国 (Vodafone DE)
@@ -29,7 +29,6 @@ DOMAIN-SUFFIX,vuk-gto.prod.ondemandconnectivity.com
 DOMAIN-SUFFIX,voxi.co.uk
 DOMAIN,epdg.vodafone.co.uk
 IP-CIDR,88.82.0.0/19,no-resolve
-IP-CIDR,88.82.11.208/28,no-resolve
 IP-CIDR,148.252.188.96/28,no-resolve
 
 # 英国 (EE UK / CTExcel UK / CMLink UK)
@@ -37,14 +36,15 @@ IP-CIDR,148.252.188.96/28,no-resolve
 DOMAIN-SUFFIX,mnc030.mcc234.pub.3gppnetwork.org
 DOMAIN-SUFFIX,mnc008.mcc234.pub.3gppnetwork.org
 DOMAIN-SUFFIX,mnc033.mcc234.pub.3gppnetwork.org
-DOMAIN-SUFFIX,epdg.epc.mnc033.mcc234.pub.3gppnetwork.org
 DOMAIN-SUFFIX,ctexcel.com
 DOMAIN-SUFFIX,go-esim.com
 DOMAIN,se.sim.ct.ee.co.uk
+# 保留原有 Apple 兼容项。此域也可能被其他 Apple 服务使用。
 DOMAIN,gspe1-ssl.ls.apple.com
 IP-CIDR6,2a01:4c8:f000:4030::1/128,no-resolve
 IP-CIDR,46.68.0.0/17,no-resolve
 IP-CIDR,31.94.76.0/28,no-resolve
+
 # O2 UK / Giffgaff
 DOMAIN-SUFFIX,mnc010.mcc234.pub.3gppnetwork.org
 IP-CIDR,87.194.0.0/16,no-resolve
@@ -55,4 +55,3 @@ IP-CIDR,87.194.0.0/16,no-resolve
 DOMAIN-SUFFIX,mnc260.mcc310.pub.3gppnetwork.org
 IP-CIDR,208.54.0.0/16,no-resolve
 IP-CIDR,66.209.64.0/18,no-resolve
-
